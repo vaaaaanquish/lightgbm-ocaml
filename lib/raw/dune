@@ -1,0 +1,4 @@
+(library
+ (name lightgbm_raw)
+ (public_name lightgbm.raw)
+ (libraries ctypes ctypes-foreign))

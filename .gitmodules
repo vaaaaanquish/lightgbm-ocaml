@@ -1,0 +1,3 @@
+[submodule "vendor/lightgbm"]
+	path = vendor/lightgbm
+	url = git@github.com:lightgbm-org/LightGBM.git
