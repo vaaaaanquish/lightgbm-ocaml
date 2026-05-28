@@ -15,7 +15,7 @@ LightGBM is vendored as a git submodule and built from source via CMake. No syst
 
 ```bash
 # Clone with submodules
-git clone --recursive https://github.com/xxx/ocaml-lightgbm.git
+git clone --recursive https://github.com/vaaaaanquish/ocaml-lightgbm.git
 cd ocaml-lightgbm/lightgbm-ocaml
 
 # Build LightGBM from source
